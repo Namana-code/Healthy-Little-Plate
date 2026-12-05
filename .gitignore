@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build outputs
+dist/
+build/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Local SQLite databases and journal files
+*.db
+*.db-*
+*.sqlite*
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

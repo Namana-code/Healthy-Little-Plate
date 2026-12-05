@@ -1,0 +1,46 @@
+:root {
+  /* Soft Green, Yellow, Orange & Light Cream Palette */
+  --bg-cream: #fbf9f2;
+  --bg-cream-warm: #f5f0e3;
+  --bg-card: #ffffff;
+
+  --green-50: #edf6ed;
+  --green-100: #d8ead8;
+  --green-400: #70ad7b;
+  --green-500: #35855b;
+  --green-700: #245641;
+
+  --orange-50: #fff2e9;
+  --orange-100: #ffe1ca;
+  --orange-400: #f49b5b;
+  --orange-500: #e8793d;
+  --orange-700: #a95026;
+
+  --yellow-50: #fff9e4;
+  --yellow-100: #fff0c2;
+  --yellow-400: #f5cc61;
+  --yellow-500: #eab33f;
+  --yellow-700: #795b15;
+
+  --teal-50: #e8f8f5;
+  --teal-500: #26a69a;
+
+  --text-dark: #25372d;
+  --text-muted: #657369;
+  --border-soft: #e7e6da;
+
+  --shadow-sm: 0 5px 16px rgba(38, 57, 44, 0.055);
+  --shadow-md: 0 14px 36px rgba(38, 57, 44, 0.09);
+  --shadow-lg: 0 24px 60px rgba(38, 57, 44, 0.14);
+
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+
+  --font-display: 'Fredoka', 'Noto Sans Kannada', sans-serif;
+  --font-body: 'Nunito', 'Noto Sans Kannada', sans-serif;
+
+  --transition-fast: 0.2s ease;
+  --transition-smooth: 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
